@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "name": "Laptop",
+    "description": "High-performance laptop with 16GB RAM and 512GB SSD",
+    "price": 1299.99,
+    "quantity": 5,
+    "createdAt": "2025-11-20T10:30:00.000Z"
+  },
+  {
+    "id": "2",
+    "name": "Wireless Mouse",
+    "description": "Ergonomic wireless mouse with adjustable DPI",
+    "price": 29.99,
+    "quantity": 50,
+    "createdAt": "2025-11-21T14:15:00.000Z"
+  },
+  {
+    "id": "3",
+    "name": "Mechanical Keyboard",
+    "description": "RGB mechanical keyboard with Cherry MX switches",
+    "price": 159.99,
+    "quantity": 20,
+    "createdAt": "2025-11-22T09:00:00.000Z"
+  },
+  {
+    "id": "4",
+    "name": "USB-C Hub",
+    "description": "Multi-port USB-C hub with HDMI, USB 3.0, and SD card reader",
+    "price": 49.99,
+    "quantity": 30,
+    "createdAt": "2025-11-23T11:45:00.000Z"
+  },
+  {
+    "id": "5",
+    "name": "Monitor Stand",
+    "description": "Adjustable monitor stand with storage compartment",
+    "price": 39.99,
+    "quantity": 15,
+    "createdAt": "2025-11-24T16:20:00.000Z"
+  }
+]

@@ -1,0 +1,33 @@
+<table>
+    <thead>
+        <tr>
+            <th>Email</th>
+            <th>Name</th>
+            <th>Phone</th>
+            <th>Username</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for (user of users(); track user.id) {
+        <tr>
+            <td>{{ user.email }}</td>
+            <td>{{ user.name }}</td>
+            <td>{{ user.phone }}</td>
+            <td>{{ user.username }}</td>
+            <td>
+                <button (click)="editUser(user)">Edit</button>
+                <button (click)="deleteUser(user.id)">Delete</button>
+            </td>
+        </tr>
+        }
+    </tbody>
+</table>
+@if (isModalOpen()) {
+  <app-user-form 
+    [user]="selectedUser()" 
+    [isOpen]="isModalOpen()" 
+    (closeModal)="closeModal()" 
+    (saveUser)="handleSaveUser($event)">
+  </app-user-form>
+}
